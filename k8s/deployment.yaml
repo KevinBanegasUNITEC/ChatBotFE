@@ -24,7 +24,7 @@ spec:
         - containerPort: 3000
         env:                       
         - name: REACT_APP_API_URL
-          value: "http://192.168.59.100:32000"
+          value: "http://localhost:32000"
         - name: REACT_APP_POD_NAME
           valueFrom:
             fieldRef:
