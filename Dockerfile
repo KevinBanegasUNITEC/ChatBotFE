@@ -16,6 +16,9 @@ WORKDIR /app
 # Copy package files
 COPY package*.json ./
 
+RUN mkdir -p /app/node_modules/.cache && \
+    chmod -R 777 /app/node_modules
+
 # Install dependencies and curl for healthcheck
 RUN npm install && \
     npm ci --only=production && \
